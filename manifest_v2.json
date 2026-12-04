@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.doubao.band2048",
+    "restype": "quick_app",
+    "name": "2048-AI优化版",
+    "description": "2048 腕上合成｜AI 优化版\n\n还在因2048玩不过别人而焦虑？还在一步步操作？\n\n内置 真AI 代打引擎{每一步都真实计算}：全程自动，你只要抬腕看它表演；手痒了随时接管自己下。\n\n深/浅双主题，滑动合并跟手不拖沓。纯本地运行，真机实测常规玩法目前最高9万多分，平均3万多分，\n一秒约5步。真机分数比模拟器高，手感比预览的好。\n\n隐藏玩法：快速点击首页最高分可以设置‘’死亡回退{作弊功能}'',分数将更高。其余功能请自行探索。\n\n提示：为防止滑动退出和棋局冲突，首页退出方法是连击顶部2048三次！！！",
+    "preview": [
+      "media/预览1_深色棋盘.png",
+      "media/预览2_深色设置.png",
+      "media/预览3_浅色棋盘.png",
+      "media/预览4_浅色设置.png"
+    ],
+    "icon": "media/图标_512.png",
+    "cover": "media/封面_3x2_实拍版.png",
+    "author": [
+      {
+        "name": "oldboy20",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.100",
+      "file_name": "downloads/2048_1.0.100.rpk",
+      "versionCode": 101
+    }
+  },
+  "ext": {}
+}
